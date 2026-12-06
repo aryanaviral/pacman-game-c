@@ -115,7 +115,7 @@ void draw()
 
     SetConsoleTextAttribute(hOut, 15);
     printf("\n============================\n");
-    printf(" CONTROLS: W A S D | X: EXIT\n");
+    printf(" CONTROLS: W A S D | M: EXIT\n");
 
 }
 
