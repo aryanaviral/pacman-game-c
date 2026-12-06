@@ -20,6 +20,17 @@ This project was made to practise C programming and understand how basic game lo
 - Sound effects
 - Win and Game Over screens
 
+## Screenshots
+
+### Gameplay
+![Gameplay](GameScreenShots/gamePlay.png)
+
+### Title Screen
+![Title Screen](GameScreenShots/titleScreen.png)
+
+### Game Over
+![Game Over](GameScreenShots/gameOver.png)
+
 ## Controls
 
 | Key | Action |
